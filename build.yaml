@@ -1,0 +1,11 @@
+targets:
+  $default:
+    builders:
+      mobx_codegen|mobx_generator:
+        options:
+          store_name: Store
+        generate_for:
+          - lib/stores/*.dart
+      hive_generator:
+        generate_for:
+          - lib/models/*.dart
